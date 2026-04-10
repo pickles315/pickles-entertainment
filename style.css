@@ -1,0 +1,44 @@
+body {
+  background: #1a0000;
+  color: #ff8000;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.video-buttons {
+  margin: 20px 0;
+}
+
+button {
+  background-color: #ff4500;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.player-container {
+  margin: 20px auto;
+  max-width: 800px;
+  border: 2px solid #ff4500;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #2b0000;
+  display: flex;
+  justify-content: center;
+}
+
+.player-container video {
+  width: 100%;          /* full width of container */
+  aspect-ratio: 16/9;   /* fixes height proportionally */
+  height: auto;
+  border-radius: 8px;
+  background-color: black; /* shows black if video doesn’t load */
+}

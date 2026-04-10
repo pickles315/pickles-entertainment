@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Streaming Site</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>🎬 My Streaming Site</h1>
+
+  <div class="video-buttons">
+    <button onclick="playVideo('FNAF.mp4')">FNAF</button>
+    <button onclick="playVideo('Animations.mp4')">Animations</button>
+    <button onclick="playVideo('Movies.mp4')">Movies</button>
+  </div>
+
+  <div class="player-container">
+    <video id="video" controls width="800"></video>
+  </div>
+
+  <script src="js/player.js"></script>
+</body>
+</html>
